@@ -1,0 +1,23 @@
+# AWS Credentials
+.aws/
+*.pem
+*.key
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+response.json
+/tmp/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
